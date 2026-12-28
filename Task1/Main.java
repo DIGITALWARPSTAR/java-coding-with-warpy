@@ -24,6 +24,7 @@ public class Main {
 
 public static void evenOrOdd(){
    int number = scanner.nextInt();
+   if(number < 0)
    if(number % 2 == 1 ) {
     System.out.println("number is odd");
     } else { 
